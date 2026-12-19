@@ -1,2 +1,2 @@
 # Network-system-administrator
-Windows Server and Enterprise Systems.
+Network and Windows Server administration labs, configurations, assignments, and infrastructure projects.
